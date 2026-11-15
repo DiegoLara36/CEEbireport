@@ -14,11 +14,8 @@
     text-rendering: optimizeLegibility;
 }
 
-.site-header { background: linear-gradient(110deg, #830c0f, #4f0709); border-bottom-color: #4f0709; }
-.site-header .brand-copy strong, .site-header .header-source { color: #fff; }
-.site-header .brand-copy small { color: #ead7d7; }
-.site-header .main-nav a { color: #ead7d7; }
-.site-header .main-nav a:hover, .site-header .main-nav a.is-active { color: #fff; }
+.site-header { background: #830C0FFF; border-bottom-color: #830C0FFF; }
+.site-header .brand-copy strong, .site-header .brand-copy small, .site-header .header-source, .site-header .main-nav a, .site-header .main-nav a:hover, .site-header .main-nav a.is-active, .site-header .brand-mark { color: #686868; font-weight: 700; }
 .site-header .main-nav a.is-active::after { background: #fff; }
 .brand-mark { background: #fff; color: #830c0f; }
 .brand-logo { width: 42px; height: 42px; object-fit: contain; border-radius: 6px; background: #fff; }
