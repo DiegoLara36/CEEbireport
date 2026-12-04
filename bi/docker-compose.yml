@@ -1,0 +1,11 @@
+services:
+  metabase:
+    image: metabase/metabase:latest
+    container_name: ceebireport_metabase
+    ports:
+      - "3000:3000"
+    env_file:
+      - .env
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    restart: unless-stopped
